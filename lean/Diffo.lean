@@ -12,7 +12,7 @@ answer. See `docs/system-design.md`.
 `Diffo.Reply` the `Observation`, the reply shapes, and `rejectedIf`. Tests
 run as part of `lake build` (`Tests` is a default target).
 
-Targets built on Lean 4.35.0 can import `Diffo` directly; targets pinned to
+Targets built on Lean 4.36.0 can import `Diffo` directly; targets pinned to
 other toolchains (or standalone adapters such as
 `targets/pyform-range/lean/DiffoAdapter.lean`) may embed a local copy of
 these definitions. Templates for the four canonical `Finding.lean` forms live

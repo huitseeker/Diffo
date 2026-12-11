@@ -104,7 +104,7 @@ Responses for `check_q`:
 {"q": "fails"}
 {"q": "unchecked", "why": "..."}
 ```
-Note: Targets on Lean 4.35.0 can import `Diffo` from `lean/Diffo.lean` directly;
+Note: Targets on Lean 4.36.0 can import `Diffo` from `lean/Diffo.lean` directly;
 targets on other Lean toolchains can embed a minimal codec or wrap a compiled
 Lean binary with a thin Python driver (see `targets/heapsort/worker.py`).
 

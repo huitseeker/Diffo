@@ -115,7 +115,7 @@ Create a self-contained directory containing:
 - `compare.toml` — value/error comparison policy and `[declared_errors]`.
 - `preflight.json` — one known-good tagged-JSON fixture `{"value": ..., "expected": {"ok": ...}}`.
 - Original driver — JSONL worker handling `echo` and `run`.
-- Lean adapter — JSONL worker handling `echo`, `run`, and `check_q` (reuse `lean/Diffo.lean` when on Lean 4.35.0, or embed the codec).
+- Lean adapter — JSONL worker handling `echo`, `run`, and `check_q` (reuse `lean/Diffo.lean` when on Lean 4.36.0, or embed the codec).
 - Input generator — Python (recommended: `diffo_hypothesis` + Hypothesis) handling `describe`, `seeds`, `generate`, `fuzz`, `check`, and `violate`.
 
 Read [wire-protocol.md](./references/wire-protocol.md) for exact schemas,
